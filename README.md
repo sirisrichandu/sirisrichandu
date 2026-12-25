@@ -65,13 +65,6 @@ Git | GitHub | VS Code | Google Colab | Kaggle
 
 ---
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sirisrichandu&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sirisrichandu&layout=compact&theme=tokyonight)
-
----
 
 ### 🤝 Connect With Me
 
